@@ -1,4 +1,5 @@
 """One pass over the sampled articles, with validation at fixed intervals."""
+import argparse
 import json
 from time import perf_counter
 
@@ -18,14 +19,14 @@ def backbone():
     return BartForConditionalGeneration.from_pretrained(MODEL, attn_implementation="eager")
 
 
-def adapter():
+def adapter(rank):
     config = LoraConfig(
-        task_type=TaskType.SEQ_2_SEQ_LM, r=8, lora_alpha=16, lora_dropout=0.05,
+        task_type=TaskType.SEQ_2_SEQ_LM, r=rank, lora_alpha=2 * rank, lora_dropout=0.05,
         target_modules=r".*decoder\.layers\.\d+\.(self_attn|encoder_attn)\.(q_proj|v_proj)",
         bias="none",
     )
     model = get_peft_model(backbone(), config)
-    assert model.get_nb_trainable_parameters()[0] == 294912
+    assert model.get_nb_trainable_parameters()[0] == 24 * 2 * 768 * rank
     return model.to(DEVICE)
 
 
@@ -55,12 +56,13 @@ def validate(model, data):
     return total / count
 
 
-def train():
+def train(rank=8):
+    prefix = "" if rank == 8 else f"r{rank}-"
     set_seed(SEED)
     tok = AutoTokenizer.from_pretrained(MODEL)
     train_data = encode(read("train"), tok)
     val_data = encode(read("validation"), tok)
-    model = adapter()
+    model = adapter(rank)
     trainable = [p for p in model.parameters() if p.requires_grad]
     optimizer = torch.optim.AdamW(trainable, lr=0.0005, weight_decay=0.01, foreach=False)
     steps = len(train_data["labels"]) // BATCH
@@ -77,8 +79,8 @@ def train():
             run["seconds"] = perf_counter() - start
             print(f"{step}: validation {loss:.4f}, {run['seconds']:.1f}s", flush=True)
             if step:
-                model.save_pretrained(f"cache/step-{step}", save_embedding_layers=False)
-            (RESULTS / "training.json").write_text(json.dumps(run, indent=2) + "\n")
+                model.save_pretrained(f"cache/{prefix}step-{step}", save_embedding_layers=False)
+            (RESULTS / f"{prefix}training.json").write_text(json.dumps(run, indent=2) + "\n")
             model.train()
         if step == steps:
             break
@@ -94,4 +96,6 @@ def train():
 
 
 if __name__ == "__main__":
-    train()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--rank", type=int, choices=[8, 32], default=8)
+    train(parser.parse_args().rank)
