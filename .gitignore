@@ -1,0 +1,12 @@
+.venv/
+.env312/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+cache/
+tmp/
+*.aux
+*.out
+*.log
+*.fls
+*.fdb_latexmk
