@@ -1,0 +1,5 @@
+{
+  "system": "t5-lora",
+  "criterion": "rougeLsum",
+  "split": "validation"
+}

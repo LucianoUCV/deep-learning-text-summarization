@@ -1,0 +1,13 @@
+model,split,field,n,words,median,limit,truncated
+bart,train,article,20000,689.61,787.0,512,15965
+bart,train,highlights,20000,51.53,64.0,128,573
+bart,validation,article,1000,681.55,770.5,512,750
+bart,validation,highlights,1000,58.68,73.0,128,52
+bart,test,article,2000,677.5,764.5,512,1525
+bart,test,highlights,2000,55.55,67.0,128,78
+t5,train,article,20000,689.61,890.0,512,17092
+t5,train,highlights,20000,51.53,70.0,128,1046
+t5,validation,article,1000,681.55,866.0,512,813
+t5,validation,highlights,1000,58.68,80.0,128,85
+t5,test,article,2000,677.5,865.5,512,1670
+t5,test,highlights,2000,55.55,74.0,128,134

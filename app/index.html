@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>News summarizer</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#1d211e;--muted:#626661;--line:#d6d6ce;--accent:#8b2a1b;--serif:Georgia,'Times New Roman',serif}
+body{margin:0;color:var(--ink);background:#f8f8f4;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{width:min(1190px,91vw);margin:clamp(24px,6vh,78px) auto 30px}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{border-top:4px solid;padding:23px 0 24px;align-items:baseline}
+h1,h2,p{margin:0}
+h1{font:normal clamp(37px,5.1vw,65px)/1.13 var(--serif);letter-spacing:-.05em}
+h2{font-size:15px;font-weight:600}
+header p,.meta,footer,button{font-size:14px}
+header p,.meta,footer{color:var(--muted)}
+main>div{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-top:1px solid var(--ink);background:#fff}
+section{padding:22px 27px;min-width:0;display:flex;flex-direction:column}
+section+section{border-left:1px solid var(--line)}
+.row{min-height:36px}
+.row:first-child{border-bottom:1px solid var(--line);padding-bottom:12px}
+.row:last-child{border-top:1px solid var(--line);padding-top:16px;min-height:61px}
+button{color:var(--accent);border:0;background:transparent;padding:5px 0;cursor:pointer;font-weight:500;display:inline-flex;align-items:center;gap:6px}
+button:hover{text-decoration:underline;text-underline-offset:3px}
+button:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+button:disabled{opacity:.55;cursor:default;text-decoration:none}
+[hidden]{display:none}
+#run{padding:11px 20px;background:var(--ink);color:white;border-radius:4px;font-weight:600;gap:16px}
+#run:hover{background:#383d39;text-decoration:none}
+svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.55}
+textarea,#result{padding:0;margin:20px 0;width:100%;height:clamp(290px,49vh,610px);resize:none;overflow:auto;overflow-wrap:anywhere;border:none;background:none;color:inherit;font:18px/1.65 var(--serif)}
+textarea::placeholder{color:#777a73}
+#result{font-size:clamp(20px,1.8vw,25px);line-height:1.5}
+#result.empty{font:italic 19px/1.55 var(--serif);color:var(--muted)}
+#notice{color:var(--accent);font-size:14px;margin-bottom:16px}
+.meta{font-variant-numeric:tabular-nums}
+footer{padding:18px 0;font-size:13px}
+@media(max-width:750px){
+main>div{grid-template-columns:1fr}
+header,footer{flex-direction:column;align-items:start;gap:6px}
+header{padding:14px 0}
+section{padding:16px}
+section+section{border-left:none;border-top:1px solid var(--ink)}
+textarea{height:240px;font-size:17px}
+#result{height:auto;min-height:130px}
+#run{padding:10px 14px;gap:8px}
+}
+</style>
+</head>
+<body>
+<main>
+<header><h1>News summarizer</h1><p>{{model}} &nbsp; / &nbsp; CNN/DailyMail</p></header>
+<div>
+<section>
+<div class="row"><h2><label for="article">Article</label></h2><button id="sample">Use example</button></div>
+<textarea id="article" placeholder="Paste an English news article here." spellcheck="false"></textarea>
+<div class="row"><span id="count" class="meta">0 words</span><button id="run" disabled>Summarize<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 10h15m-6-6 6 6-6 6"/></svg></button></div>
+</section>
+<section>
+<div class="row"><h2>Summary</h2><button id="copy" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="7" y="6" width="10" height="12" rx="1"/><path d="M13 4V2H3v12h2"/></svg><span>Copy</span></button></div>
+<p id="result" class="empty" aria-live="polite">Your summary will appear here.</p>
+<p id="notice" role="status" hidden></p>
+<div class="row"><span class="meta" id="length">—</span><span class="meta" id="saved"></span></div>
+</section>
+</div>
+<footer><span>Processed locally. Articles are never uploaded.</span><span>Check names, dates and figures against the article.</span></footer>
+</main>
+<script>
+const example = `The first passenger train in eight years arrived at Redwick station on Monday morning, marking the return of a direct rail service to the city centre. Around 150 people gathered on the platform to watch the 7.15 train depart.
+
+The line closed in 2016 after flooding damaged a bridge near the town. For much of the past eight years, passengers have had to take a replacement bus to the next station. The new train takes 22 minutes to reach the city, about half the time of the bus journey.
+
+Work on the bridge began last spring. Engineers replaced two steel spans and raised the track above the previous flood level. The council paid for repairs to the station roof, while the regional transport authority funded the bridge work.
+
+Trains will run every 30 minutes on weekdays and once an hour at weekends. Tickets bought for the replacement bus will be accepted on the train until the end of the month.`;
+const el=id=>document.getElementById(id);
+const article=el('article'), run=el('run'), result=el('result'), copy=el('copy'), sample=el('sample');
+const words=t=>t.trim()?t.trim().split(/\s+/).length:0;
+const count=n=>n.toLocaleString('en')+(n===1?' word':' words');
+function reset(){
+ const n=words(article.value);
+ el('count').textContent=count(n);
+ sample.textContent=n?'Clear':'Use example';
+ run.disabled=!n;
+ result.className='empty';
+ result.textContent='Your summary will appear here.';
+ el('notice').hidden=copy.hidden=true;
+ el('length').textContent='—';
+ el('saved').textContent='';
+ copy.querySelector('span').textContent='Copy';
+}
+article.oninput=reset;
+sample.onclick=()=>{article.value=words(article.value)?'':example;reset();article.setSelectionRange(0,0);article.scrollTop=0;article.focus()};
+copy.onclick=async()=>{
+ try{await navigator.clipboard.writeText(result.textContent);copy.querySelector('span').textContent='Copied'}
+ catch{const range=document.createRange();range.selectNodeContents(result);const s=getSelection();s.removeAllRanges();s.addRange(range)}
+};
+run.onclick=async()=>{
+ const text=article.value.trim();
+ if(!text)return;
+ reset();
+ run.disabled=article.readOnly=sample.disabled=true;
+ result.textContent='Summarizing…';
+ try{
+  const response=await fetch('/summarize',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({article:text})});
+  const data=await response.json();
+  if(!response.ok)throw Error(data.error);
+  result.textContent=data.text;
+  result.className='';
+  const n=words(data.text),change=Math.round(100*(1-n/words(text)));
+  el('length').textContent=count(n);
+  el('saved').textContent=change>0?change+'% shorter':'';
+  copy.hidden=false;
+  const notes=[];
+  if(data.tokens>data.limit)notes.push('The model read the first '+data.limit+' of '+data.tokens.toLocaleString('en')+' input tokens.');
+  if(data.missing.length)notes.push('Numbers to verify against the article — '+data.missing.join(', ')+'.');
+  el('notice').textContent=notes.join(' ');
+  el('notice').hidden=!notes.length;
+  if(matchMedia('(max-width:750px)').matches)result.parentElement.scrollIntoView({block:'nearest'});
+ }catch(error){result.textContent=error.message||'Unable to reach the local model.'}
+ finally{run.disabled=article.readOnly=sample.disabled=false}
+};
+</script>
+</body>
+</html>

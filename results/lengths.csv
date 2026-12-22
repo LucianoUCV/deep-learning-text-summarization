@@ -1,7 +1,0 @@
-split,field,n,words,median,p90,limit,truncated
-train,article,4096,685.83,785.0,1460.5,384,3706
-train,highlights,4096,51.78,64.0,101.0,96,497
-validation,article,128,655.36,766.0,1359.1,384,116
-validation,highlights,128,60.88,74.0,118.0,96,31
-test,article,512,674.79,779.0,1462.7,384,447
-test,highlights,512,54.11,67.0,103.9,96,65
