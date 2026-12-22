@@ -47,6 +47,14 @@ def novel_bigrams(article, summary):
     return 100 * sum(p not in seen for p in predicted) / max(1, len(predicted))
 
 
+def trim_fragment(text, tokenizer):
+    """Drop a trailing fragment only when at least one sentence remains."""
+    sentences = tokenizer.tokenize(text)
+    if len(sentences) > 1 and not re.search(r"""[.!?]["'’”)\]]*$""", text.rstrip()):
+        return text[:text.rfind(sentences[-1])].rstrip()
+    return text
+
+
 def score(row, prediction, tokenizer):
     reference = row["highlights"]
     hypothesis = "\n".join(tokenizer.tokenize(prediction))
@@ -65,20 +73,41 @@ def save_csv(name, rows):
 
 
 def aggregate(scores):
-    avg, intervals = [], []
+    by_seed = []
+    means = []
+    for model in LABELS:
+        group = [r for r in scores if r["model"] == model]
+        for seed in sorted(set(r["seed"] for r in group)):
+            rows = [r for r in group if r["seed"] == seed]
+            by_seed.append(dict(model=model, seed=seed, **averages(rows)))
+        means.append(dict(model=model, **averages(group)))
+    save_csv("by_seed.csv", by_seed)
+    save_csv("summary.csv", means)
+    paired_intervals(scores)
+
+
+def averages(rows):
+    numeric = {k: round(float(np.mean([r[k] for r in rows])), 4)
+               for k in METRICS + ["words", "novel"]}
+    return dict(**numeric, flagged=sum(bool(r["missing_numbers"]) for r in rows), n=len(rows))
+
+
+def paired_intervals(scores):
+    intervals = []
     arrays = {}
     for model in LABELS:
         group = [r for r in scores if r["model"] == model]
-        arrays[model] = np.array([[r[k] for k in METRICS] for r in group])
-        means = {k: round(float(np.mean([r[k] for r in group])), 4)
-                 for k in METRICS + ["words", "novel"]}
-        avg.append(dict(model=model, **means, flagged=sum(bool(r["missing_numbers"]) for r in group)))
-    save_csv("summary.csv", avg)
+        # Within each method, rows are in test order, then training seed.
+        values = np.array([[r[k] for k in METRICS] for r in group])
+        n = len(set(r["id"] for r in group))
+        arrays[model] = values.reshape(n, -1, len(METRICS)).mean(axis=1)
+    final42 = np.array([[r[k] for k in METRICS] for r in scores
+                        if r["model"] == "tuned" and r["seed"] == SEED])
     n = len(arrays["lead"])
     samples = np.random.default_rng(SEED).integers(n, size=(5000, n))
     for a, b in [("tuned", "base"), ("tuned", "early"), ("tuned", "lead"),
                  ("tuned", "prefix"), ("wide", "tuned"), ("wide", "lead")]:
-        diff = arrays[a] - arrays[b]
+        diff = (final42 if b == "early" else arrays[a]) - arrays[b]
         for j, metric in enumerate(METRICS):
             delta = diff[:, j]
             low, high = np.percentile(delta[samples].mean(axis=1), [2.5, 97.5])
@@ -94,23 +123,39 @@ def evaluate():
     assert ids == json.loads((RESULTS / "ids.json").read_text())["test"]
     tokenizer = splitter()
     predictions = {}
-    for model in ("base", "early", "tuned", "wide"):
+    for model in ("base", "early", "tuned", "wide", "tuned43", "wide43", "tuned44", "wide44"):
         pred = json.loads((RESULTS / f"{model}.json").read_text())
         assert list(pred) == ids and all(s.strip() for s in pred.values())
         predictions[model] = pred
-    scores = []
+    scores, sensitivity = [], []
     for row in test:
         key = row["id"]
-        texts = {m: pred[key] for m, pred in predictions.items()}
-        texts["lead"] = " ".join(tokenizer.tokenize(row["article"])[:3])
-        # Copy exactly as many whitespace-separated words as rank 8 generated.
-        texts["prefix"] = " ".join(row["article"].split()[:len(texts["tuned"].split())])
-        for name in LABELS:
-            scores.append(dict(id=key, model=name, **score(row, texts[name], tokenizer)))
+        lead = " ".join(tokenizer.tokenize(row["article"])[:3])
+        entries = [("lead", 0, lead), ("base", 0, predictions["base"][key]),
+                   ("early", SEED, predictions["early"][key])]
+        for seed, suffix in [(42, ""), (43, "43"), (44, "44")]:
+            tuned = predictions["tuned" + suffix][key]
+            prefix = " ".join(row["article"].split()[:len(tuned.split())])
+            entries.extend([("tuned", seed, tuned), ("wide", seed, predictions["wide" + suffix][key]),
+                            ("prefix", seed, prefix)])
+        for name, seed, text in entries:
+            raw = score(row, text, tokenizer)
+            scores.append(dict(id=key, model=name, seed=seed, **raw))
+            if name in ("base", "tuned", "wide"):
+                short = trim_fragment(text, tokenizer)
+                after = score(row, short, tokenizer) if short != text else raw
+                sensitivity.append((name, short != text, after["words"], after["rougeLsum"]))
+    trimmed = []
+    for model in ("base", "tuned", "wide"):
+        group = [r for r in sensitivity if r[0] == model]
+        trimmed.append(dict(model=model, changed=sum(r[1] for r in group), n=len(group),
+                            words=round(np.mean([r[2] for r in group]), 4),
+                            rougeLsum=round(np.mean([r[3] for r in group]), 4)))
+    save_csv("trimmed.csv", trimmed)
     save_csv("scores.csv", scores)
     aggregate(scores)
-    print((RESULTS / "summary.csv").read_text())
 
 
 if __name__ == "__main__":
     evaluate()
+    print((RESULTS / "summary.csv").read_text())

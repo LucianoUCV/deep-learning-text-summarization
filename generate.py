@@ -16,6 +16,9 @@ CHECKPOINTS = {
     "tuned": "cache/step-512",
     "wide": "cache/r32-step-512",
 }
+for seed in (43, 44):
+    CHECKPOINTS[f"tuned{seed}"] = f"cache/s{seed}-step-512"
+    CHECKPOINTS[f"wide{seed}"] = f"cache/s{seed}-r32-step-512"
 DECODE_BATCH = 32
 
 

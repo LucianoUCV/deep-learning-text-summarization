@@ -5,8 +5,26 @@ import numpy as np
 from transformers import AutoTokenizer
 
 from data import MODEL, SIZES, read
-from evaluate import save_csv
+from evaluate import novel_bigrams, save_csv, splitter
 from train import SOURCE, TARGET
+
+
+def reference_coverage(rows, tokenizer):
+    """Mean fraction of reference word pairs found verbatim in each source window."""
+    punkt = splitter()
+    articles = [r["article"] for r in rows]
+    windows = {"Lead-3": [" ".join(punkt.tokenize(s)[:3]) for s in articles]}
+    for cap in (128, 256, SOURCE, 512, 640, 768, 896, 1024):
+        ids = tokenizer(articles, max_length=cap, truncation=True).input_ids
+        windows[str(cap)] = tokenizer.batch_decode(ids, skip_special_tokens=True,
+                                                   clean_up_tokenization_spaces=False)
+    windows["Full article"] = articles
+    results = []
+    for window, texts in windows.items():
+        coverage = [100 - novel_bigrams(text, row["highlights"])
+                    for text, row in zip(texts, rows, strict=True)]
+        results.append(dict(window=window, coverage=round(np.mean(coverage), 4)))
+    save_csv("coverage.csv", results)
 
 
 def describe():
@@ -26,6 +44,7 @@ def describe():
     for a, b in [("train", "validation"), ("train", "test"), ("validation", "test")]:
         print(a, b, "shared articles", len(articles[a] & articles[b]))
     save_csv("lengths.csv", summary)
+    reference_coverage(read("test"), tokenizer)
 
 
 if __name__ == "__main__":

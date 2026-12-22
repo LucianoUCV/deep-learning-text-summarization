@@ -56,9 +56,11 @@ def validate(model, data):
     return total / count
 
 
-def train(rank=8):
+def train(rank=8, seed=SEED):
     prefix = "" if rank == 8 else f"r{rank}-"
-    set_seed(SEED)
+    if seed != SEED:
+        prefix = f"s{seed}-" + prefix
+    set_seed(seed)
     tok = AutoTokenizer.from_pretrained(MODEL)
     train_data = encode(read("train"), tok)
     val_data = encode(read("validation"), tok)
@@ -68,7 +70,7 @@ def train(rank=8):
     steps = len(train_data["labels"]) // BATCH
     lr = torch.optim.lr_scheduler.LambdaLR(
         optimizer, lambda i: min((i + 1) / 32, (steps - i) / (steps - 31)))
-    run = dict(seed=SEED, device=DEVICE, torch=torch.__version__, steps=steps,
+    run = dict(seed=seed, rank=rank, device=DEVICE, torch=torch.__version__, steps=steps,
                parameters=model.get_nb_trainable_parameters(), validation={}, losses=[])
     print(DEVICE, run["parameters"], flush=True)
     start = perf_counter()
@@ -98,4 +100,6 @@ def train(rank=8):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--rank", type=int, choices=[8, 32], default=8)
-    train(parser.parse_args().rank)
+    parser.add_argument("--seed", type=int, default=SEED)
+    args = parser.parse_args()
+    train(args.rank, args.seed)

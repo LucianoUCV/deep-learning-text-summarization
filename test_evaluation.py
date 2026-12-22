@@ -1,6 +1,6 @@
 import unittest
 
-from evaluate import SCORER, novel_bigrams, numbers
+from evaluate import SCORER, novel_bigrams, numbers, splitter, trim_fragment
 from data import sample, read
 
 
@@ -21,6 +21,12 @@ class EvaluationTests(unittest.TestCase):
 
     def test_bigrams(self):
         self.assertEqual(novel_bigrams("one two three", "One, two four"), 50)
+
+    def test_trim_preserves_complete_sentences(self):
+        tok = splitter()
+        self.assertEqual(trim_fragment("School opens. The next", tok), "School opens.")
+        self.assertEqual(trim_fragment("School opens. It closes.", tok), "School opens. It closes.")
+        self.assertEqual(trim_fragment("School opens", tok), "School opens")
 
     def test_test_order(self):
         self.assertEqual(sample("test"), read("test"))
