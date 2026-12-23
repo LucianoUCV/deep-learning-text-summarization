@@ -92,6 +92,22 @@ def select_candidate(validation):
     return dict(system=winner["model"], criterion=metric, split="validation")
 
 
+def compare_gains(groups):
+    """Compare within-family ROUGE-Lsum changes on the same articles."""
+    models = ("t5-lora", "t5", "bart-lora", "bart")
+    scores = {m: {r["id"]: float(r["rougeLsum"]) for r in groups[m]} for m in models}
+    ids = [r["id"] for r in groups["lead"]]
+    for m in models:
+        assert len(groups[m]) == len(ids) and scores[m].keys() == scores["t5"].keys()
+    tuned_t5, t5, tuned_bart, bart = (np.array([scores[m][i] for i in ids]) for m in models)
+    gain_t5, gain_bart = tuned_t5 - t5, tuned_bart - bart
+    difference = gain_t5 - gain_bart
+    draws = np.random.default_rng(SEED).integers(len(ids), size=(5000, len(ids)), dtype=np.int32)
+    low, high = np.percentile(difference[draws].mean(axis=1), [2.5, 97.5])
+    return dict(n=len(ids), t5_gain=round(gain_t5.mean(), 6), bart_gain=round(gain_bart.mean(), 6),
+                difference=round(difference.mean(), 6), low=round(low, 6), high=round(high, 6))
+
+
 def intervals(groups):
     comparisons = [("bart-lora", "bart"), ("t5-lora", "t5"), ("bart-lora", "t5-lora"),
                    ("bart-lora", "lead"), ("t5-lora", "lead"),

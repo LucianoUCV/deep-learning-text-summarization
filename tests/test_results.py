@@ -5,7 +5,7 @@ from pathlib import Path
 import numpy as np
 
 from src.data import OUT, SIZES, load
-from src.metrics import LABELS, METRICS, average, read_table, select_candidate
+from src.metrics import LABELS, METRICS, average, compare_gains, read_table, select_candidate
 from src.review import review_plan, CATEGORIES
 
 
@@ -51,6 +51,17 @@ class ResultsTests(unittest.TestCase):
             diff = [float(x[k])-float(y[k]) for x, y in zip(a, b, strict=True)]
             self.assertAlmostEqual(sum(diff)/len(diff), float(r["difference"]), delta=0.00000051)
             self.assertEqual(sum(v > 0 for v in diff), int(r["wins"]))
+
+    def test_paired_gains(self):
+        row, = read_table(OUT / "test" / "gains.csv")
+        scores = dict(self.scores)
+        scores["t5"] = scores["t5"][::-1]
+        comparison = compare_gains(scores)
+        for key, value in comparison.items():
+            self.assertAlmostEqual(value, float(row[key]))
+        self.assertAlmostEqual(comparison["difference"], 0.987207, places=6)
+        self.assertAlmostEqual(comparison["low"], 0.415147, places=6)
+        self.assertAlmostEqual(comparison["high"], 1.55454, places=6)
 
     def test_masked_labels(self):
         labels = read_table(OUT / "review.csv")

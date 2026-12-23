@@ -10,7 +10,7 @@ from src.data import ROOT, OUT, read_split, load, save
 from src.factuality import checker, consistency
 from src.generate import BEAMS, CANDIDATES, SYSTEMS, predict
 from src.metrics import LABELS, splitter, lead_three, measure, average, select_candidate, intervals
-from src.metrics import write_table
+from src.metrics import compare_gains, write_table
 from src.train import DEVICE
 
 
@@ -51,6 +51,7 @@ def score_stage(stage, rows, systems, recompute=False):
     write_table(path / "means.csv", means)
     if stage == "test":
         write_table(path / "intervals.csv", intervals(groups))
+        write_table(path / "gains.csv", [compare_gains(groups)])
     return groups, means
 
 

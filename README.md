@@ -19,7 +19,7 @@ Mean ROUGE F1 on 2,000 held-out articles, on a scale from 0 to 100. Lead-3 copie
 | **T5 + LoRA** | **42.86** | **20.05** | **29.74** | **39.83** | **58.1** |
 | BART-large-CNN | 43.38 | 20.83 | 30.10 | 40.30 | 64.5 |
 
-T5 gained 2.46 ROUGE-Lsum points over its starting checkpoint and finished 2.44 points ahead of adapted BART. The 95% paired bootstrap interval for the latter difference was 1.98 to 2.93 points. The intervals describe variation across stories for one training seed. T5's [original training mixture](https://github.com/google-research/text-to-text-transfer-transformer/blob/main/t5/data/mixtures.py) already included CNN/DailyMail, so the comparison cannot isolate architecture alone.
+T5 gained 2.46 ROUGE-Lsum points over its starting checkpoint and finished 2.44 points ahead of adapted BART. The 95% paired bootstrap interval for the latter difference was 1.98 to 2.93 points. T5 already led by 1.45 points before training. An [exploratory comparison of the gains](results/study/test/gains.csv) attributes the remaining 0.99 points to the difference in improvement (95% interval 0.42 to 1.55). The intervals describe variation across stories for one training seed. T5's [original training mixture](https://github.com/google-research/text-to-text-transfer-transformer/blob/main/t5/data/mixtures.py) already included CNN/DailyMail, so the comparison cannot isolate architecture alone.
 
 ![Differences in ROUGE-Lsum and FactKB with paired 95% intervals](results/study/figures/comparisons.png)
 
@@ -27,7 +27,7 @@ T5 gained 2.46 ROUGE-Lsum points over its starting checkpoint and finished 2.44 
 
 In story 068, T5 reports a 2–1 win and then names the scorer of the game's *only* goal. It earned 48.44 ROUGE-Lsum and 0.9994 from FactKB. In story 070, all three reviewed systems describe past convictions and leave out the parole decision that prompted the story.
 
-For 100 randomly drawn test articles, I shuffled the three summaries per story and hid the model names. A single AI-assisted review used full-text matching, source passages and targeted searches. Each output received one primary factual judgment and a separate assessment of whether it stated the main point.
+For 100 randomly drawn test articles, I shuffled the three summaries per story and hid the model names. A language model assigned provisional labels using text matching, source passages and targeted searches. I checked examples against the source articles. Each output received one primary factual judgment and a separate assessment of whether it stated the main point.
 
 | System | No error found | Apparent error | Unclear | Main point omitted |
 |:--|--:|--:|--:|--:|
@@ -35,7 +35,7 @@ For 100 randomly drawn test articles, I shuffled the three summaries per story a
 | T5 + LoRA | 86 | 13 | 1 | 13 |
 | BART-large-CNN | 96 | 2 | 2 | 12 |
 
-The last column overlaps the others. Eleven T5 summaries omitted the main point despite having no identified factual error. Across systems, 42 of the 45 apparent errors received FactKB scores of at least 0.99. The [counts](results/study/review-counts.csv) are exploratory judgments without independent human ratings.
+The last column overlaps the others. Eleven T5 summaries omitted the main point despite having no identified factual error. Across systems, 42 of the 45 apparent errors received FactKB scores of at least 0.99. The [counts](results/study/review-counts.csv) describe one exploratory set of labels. No independent second set of ratings was collected.
 
 ## Reproduction
 
@@ -84,7 +84,7 @@ For a complete training run, choose a destination that does not yet exist.
 python -m src.reproduce cache/retraining
 ```
 
-The original runs used an Apple M4 with 24 GB of unified memory and PyTorch MPS. Training with validation took about 44 minutes for BART and 80 minutes for T5. Allow several hours for the entire experiment including generation. The code selects CUDA, MPS or CPU in that order. Retraining can give different results across devices.
+A sample of 20,000 training articles gave each model 2,500 updates within the available training time. The original runs used an Apple M4 with 24 GB of unified memory and PyTorch MPS. Training with validation took about 44 minutes for BART and 80 minutes for T5. Allow several hours for the entire experiment including generation. The code selects CUDA, MPS or CPU in that order. Retraining can give different results across devices.
 
 ## Local summarizer
 
@@ -97,8 +97,6 @@ After step 1, run `python -m app` and open [127.0.0.1:8765](http://127.0.0.1:876
 - [Decoding](src/generate.py) uses four beams for all generative test systems. On the [same 128 validation articles](results/study/decoding.csv), switching from greedy to four beams improved BART by 2.92 ROUGE-Lsum points and T5 by 1.36.
 - [Selection](model/selection.json) compares only the two local adapters on [validation](results/study/validation/means.csv). T5 led 40.83 to 37.82. The gap exceeded the 0.5-point tolerance for a FactKB tie-break.
 - [Evaluation](src/metrics.py) uses stemmed ROUGE, 5,000 paired bootstrap draws and a numeral check. The [context analysis](results/study/test/context.csv) separates stories by truncation. [Review](src/review.py) reconstructs the randomized letters and joins labels to the archived per-story scores.
-
-The [earlier BART pilot](https://github.com/LucianoUCV/deep-learning-text-summarization/tree/pilot-bart) used a smaller sample and separate evaluation data.
 
 ## Sources
 
