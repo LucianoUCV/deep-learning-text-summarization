@@ -15,8 +15,8 @@ header{border-top:4px solid;padding:23px 0 24px;align-items:baseline}
 h1,h2,p{margin:0}
 h1{font:normal clamp(37px,5.1vw,65px)/1.13 var(--serif);letter-spacing:-.05em}
 h2{font-size:15px;font-weight:600}
-header p,.meta,footer,button{font-size:14px}
-header p,.meta,footer{color:var(--muted)}
+.meta,footer,button{font-size:14px}
+.meta,footer{color:var(--muted)}
 main>div{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-top:1px solid var(--ink);background:#fff}
 section{padding:22px 27px;min-width:0;display:flex;flex-direction:column}
 section+section{border-left:1px solid var(--line)}
@@ -52,7 +52,7 @@ textarea{height:240px;font-size:17px}
 </head>
 <body>
 <main>
-<header><h1>News summarizer</h1><p>{{model}} &nbsp; / &nbsp; CNN/DailyMail</p></header>
+<header><h1>News summarizer</h1></header>
 <div>
 <section>
 <div class="row"><h2><label for="article">Article</label></h2><button id="sample">Use example</button></div>
@@ -66,7 +66,7 @@ textarea{height:240px;font-size:17px}
 <div class="row"><span class="meta" id="length">—</span><span class="meta" id="saved"></span></div>
 </section>
 </div>
-<footer><span>Processed locally. Articles are never uploaded.</span><span>Check names, dates and figures against the article.</span></footer>
+<footer><span>Processed locally. Articles are never uploaded.</span></footer>
 </main>
 <script>
 const example = `The first passenger train in eight years arrived at Redwick station on Monday morning, marking the return of a direct rail service to the city centre. Around 150 people gathered on the platform to watch the 7.15 train depart.

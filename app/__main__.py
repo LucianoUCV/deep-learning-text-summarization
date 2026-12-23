@@ -43,8 +43,7 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_GET(self):
         if self.path == "/":
-            page = Path(__file__).with_name("index.html").read_text()
-            self.send_body(page.replace("{{model}}", LABELS[system]).encode())
+            self.send_body(Path(__file__).with_name("index.html").read_bytes())
         else:
             self.send_error(404)
 
