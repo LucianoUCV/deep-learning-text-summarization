@@ -31,10 +31,26 @@ def show_cases(first, last):
 
 def review_totals():
     labels = read_table(OUT / "review.csv")
-    totals = {m: dict.fromkeys(CATEGORIES, 0) for m in REVIEW_MODELS}
+    scores = {m: {r["id"]: r for r in read_table(OUT / "test" / f"{m}.csv")}
+              for m in REVIEW_MODELS}
+    fields = (*CATEGORIES, "main_omitted", "supported_omissions", "errors",
+              "errors_flagged", "errors_factkb_ge_099")
+    totals = {m: dict.fromkeys(fields, 0) for m in REVIEW_MODELS}
     for record, item in zip(labels, review_plan(), strict=True):
         assert record["case"] == item["case"] and record["id"] == item["id"]
-        totals[item["model"]][record["category"]] += 1
+        assert record["main_point"] in ("yes", "no")
+        category = record["category"]
+        assert category in CATEGORIES
+        omitted = record["main_point"] == "no"
+        counts = totals[item["model"]]
+        counts[category] += 1
+        counts["main_omitted"] += int(omitted)
+        counts["supported_omissions"] += int(omitted and category == "supported")
+        if category not in ("supported", "unclear"):
+            score = scores[item["model"]][item["id"]]
+            counts["errors"] += 1
+            counts["errors_flagged"] += int(bool(score["missing"]))
+            counts["errors_factkb_ge_099"] += int(float(score["factkb"]) >= 0.99)
     write_table(OUT / "review-counts.csv", [dict(model=m, **v) for m, v in totals.items()])
     return totals
 

@@ -1,0 +1,301 @@
+case,id,category,main_point,story_note
+001A,19bd8f5918fbe3a5d7bbd0b9cd4098e9cad56af2,supported,no,HSBC's five-year deal at 1.99% is missing from A.
+001B,19bd8f5918fbe3a5d7bbd0b9cd4098e9cad56af2,supported,yes,HSBC's five-year deal at 1.99% is missing from A.
+001C,19bd8f5918fbe3a5d7bbd0b9cd4098e9cad56af2,supported,yes,HSBC's five-year deal at 1.99% is missing from A.
+002A,f48cde650df76348db294d184cfe7c8196e3d237,relation,yes,Bradley saw someone hand Hernandez the gun. A makes Hernandez both parties.
+002B,f48cde650df76348db294d184cfe7c8196e3d237,supported,yes,Bradley saw someone hand Hernandez the gun. A makes Hernandez both parties.
+002C,f48cde650df76348db294d184cfe7c8196e3d237,supported,yes,Bradley saw someone hand Hernandez the gun. A makes Hernandez both parties.
+003A,94d0708e5cb80928fb6714445dfcb7e4d1848ac4,supported,yes,The researchers report nearly eight percent more creativity after stimulation.
+003B,94d0708e5cb80928fb6714445dfcb7e4d1848ac4,supported,yes,The researchers report nearly eight percent more creativity after stimulation.
+003C,94d0708e5cb80928fb6714445dfcb7e4d1848ac4,supported,yes,The researchers report nearly eight percent more creativity after stimulation.
+004A,d83b82a9cd504218e604616be3f3c3928e3428b8,supported,yes,Henry calls for four signings including a striker.
+004B,d83b82a9cd504218e604616be3f3c3928e3428b8,supported,yes,Henry calls for four signings including a striker.
+004C,d83b82a9cd504218e604616be3f3c3928e3428b8,supported,yes,Henry calls for four signings including a striker.
+005A,2ac81d1efa4e86351f7ce1941f03ae227b38e614,supported,yes,Zelizer is not named in the supplied text. C assigns the New Orleans housing programme to New York.
+005B,2ac81d1efa4e86351f7ce1941f03ae227b38e614,unsupported,yes,Zelizer is not named in the supplied text. C assigns the New Orleans housing programme to New York.
+005C,2ac81d1efa4e86351f7ce1941f03ae227b38e614,relation,yes,Zelizer is not named in the supplied text. C assigns the New Orleans housing programme to New York.
+006A,6d580f4aef62c5fa5cf69695f06b7d22a364e44f,supported,yes,Swist describes his bond with the children. B names the mother herself as her estranged partner. C gives only the charges and coaching background.
+006B,6d580f4aef62c5fa5cf69695f06b7d22a364e44f,relation,yes,Swist describes his bond with the children. B names the mother herself as her estranged partner. C gives only the charges and coaching background.
+006C,6d580f4aef62c5fa5cf69695f06b7d22a364e44f,supported,no,Swist describes his bond with the children. B names the mother herself as her estranged partner. C gives only the charges and coaching background.
+007A,5271cecdd87c79e37c2265e1c9c19adb96ffb5f0,unsupported,no,The age gap is the central point. A switches to the dress and adds an acting role absent from the source.
+007B,5271cecdd87c79e37c2265e1c9c19adb96ffb5f0,supported,yes,The age gap is the central point. A switches to the dress and adds an acting role absent from the source.
+007C,5271cecdd87c79e37c2265e1c9c19adb96ffb5f0,supported,yes,The age gap is the central point. A switches to the dress and adds an acting role absent from the source.
+008A,7ab26fc82c3a96482c6861f020e6a4b17136a550,supported,yes,"The fleet shrank from about 2,280 to just over 120 ships."
+008B,7ab26fc82c3a96482c6861f020e6a4b17136a550,supported,yes,"The fleet shrank from about 2,280 to just over 120 ships."
+008C,7ab26fc82c3a96482c6861f020e6a4b17136a550,supported,yes,"The fleet shrank from about 2,280 to just over 120 ships."
+009A,e47de018c83a11ba12e654ed150712f5e6932b12,relation,no,A joins another speaker's words to Big Boi's square. B calls the singer an actress without source evidence.
+009B,e47de018c83a11ba12e654ed150712f5e6932b12,unsupported,yes,A joins another speaker's words to Big Boi's square. B calls the singer an actress without source evidence.
+009C,e47de018c83a11ba12e654ed150712f5e6932b12,supported,yes,A joins another speaker's words to Big Boi's square. B calls the singer an actress without source evidence.
+010A,bb44ed6a7931d8cf9ca397a3a2b39ac07f7cdb2f,entity,no,Keefe died after a short illness. A confuses Rockwell's painting with the explicitly distinguished We Can Do It poster.
+010B,bb44ed6a7931d8cf9ca397a3a2b39ac07f7cdb2f,supported,yes,Keefe died after a short illness. A confuses Rockwell's painting with the explicitly distinguished We Can Do It poster.
+010C,bb44ed6a7931d8cf9ca397a3a2b39ac07f7cdb2f,supported,yes,Keefe died after a short illness. A confuses Rockwell's painting with the explicitly distinguished We Can Do It poster.
+011A,851a1b2c7a4853c6d65f085b1647ae3757e54f3e,supported,yes,Judy hopes to become a grandmother after the wedding.
+011B,851a1b2c7a4853c6d65f085b1647ae3757e54f3e,supported,yes,Judy hopes to become a grandmother after the wedding.
+011C,851a1b2c7a4853c6d65f085b1647ae3757e54f3e,supported,yes,Judy hopes to become a grandmother after the wedding.
+012A,e9bb2a697d7ce04e3531e82cd33b56bf82c42563,supported,yes,The article recommends ten food apps including meal planning tools.
+012B,e9bb2a697d7ce04e3531e82cd33b56bf82c42563,supported,yes,The article recommends ten food apps including meal planning tools.
+012C,e9bb2a697d7ce04e3531e82cd33b56bf82c42563,supported,yes,The article recommends ten food apps including meal planning tools.
+013A,4c38affa5c0242150315caec5fb84ded06ccf5c3,supported,yes,Virgin offers selfies on Dreamliner flights. Both bathroom windows and mirrors occur in the article.
+013B,4c38affa5c0242150315caec5fb84ded06ccf5c3,supported,yes,Virgin offers selfies on Dreamliner flights. Both bathroom windows and mirrors occur in the article.
+013C,4c38affa5c0242150315caec5fb84ded06ccf5c3,supported,yes,Virgin offers selfies on Dreamliner flights. Both bathroom windows and mirrors occur in the article.
+014A,517a995563a2b1b54136282b6f51edccb8820a4e,supported,yes,Degenkolb won. C makes him a losing Team Sky rider.
+014B,517a995563a2b1b54136282b6f51edccb8820a4e,supported,yes,Degenkolb won. C makes him a losing Team Sky rider.
+014C,517a995563a2b1b54136282b6f51edccb8820a4e,relation,yes,Degenkolb won. C makes him a losing Team Sky rider.
+015A,fb69639bc0d5346d88dd4e429015621b5f04bb8d,supported,yes,Abbott learned the after-three-decades diagnosis of treatable dystonia. B ends mid-quote.
+015B,fb69639bc0d5346d88dd4e429015621b5f04bb8d,supported,yes,Abbott learned the after-three-decades diagnosis of treatable dystonia. B ends mid-quote.
+015C,fb69639bc0d5346d88dd4e429015621b5f04bb8d,supported,yes,Abbott learned the after-three-decades diagnosis of treatable dystonia. B ends mid-quote.
+016A,3f006bc5ff09500a8e2eae1d3e81cb6a4810ed13,time,yes,"Release is planned after breeding, not completed. C broadens the comparison from crocodiles to all species."
+016B,3f006bc5ff09500a8e2eae1d3e81cb6a4810ed13,supported,yes,"Release is planned after breeding, not completed. C broadens the comparison from crocodiles to all species."
+016C,3f006bc5ff09500a8e2eae1d3e81cb6a4810ed13,relation,yes,"Release is planned after breeding, not completed. C broadens the comparison from crocodiles to all species."
+017A,2b5a1289ce7db61d902b15c9d85b8bdfc2a52f16,supported,no,A describes rate manipulation without the fine. B itemizes the penalties.
+017B,2b5a1289ce7db61d902b15c9d85b8bdfc2a52f16,supported,yes,A describes rate manipulation without the fine. B itemizes the penalties.
+017C,2b5a1289ce7db61d902b15c9d85b8bdfc2a52f16,supported,yes,A describes rate manipulation without the fine. B itemizes the penalties.
+018A,09557993cfb8d96b2b86cbd2925956297b82cb9d,relation,yes,"Butland is captain, not Southgate. Kane's agent called Greg Dyke, not Butland."
+018B,09557993cfb8d96b2b86cbd2925956297b82cb9d,relation,yes,"Butland is captain, not Southgate. Kane's agent called Greg Dyke, not Butland."
+018C,09557993cfb8d96b2b86cbd2925956297b82cb9d,supported,yes,"Butland is captain, not Southgate. Kane's agent called Greg Dyke, not Butland."
+019A,8fb08cacdfaa8b79af8bec6739918750119b0a1c,supported,no,Only B explicitly says Holcomb was offered her job back. The pay offer is separate.
+019B,8fb08cacdfaa8b79af8bec6739918750119b0a1c,supported,yes,Only B explicitly says Holcomb was offered her job back. The pay offer is separate.
+019C,8fb08cacdfaa8b79af8bec6739918750119b0a1c,supported,no,Only B explicitly says Holcomb was offered her job back. The pay offer is separate.
+020A,896d3845dec49db5df2f3c5967e69eff0dbe75b3,supported,no,A and C give fragrance history but omit the proposed biological effect.
+020B,896d3845dec49db5df2f3c5967e69eff0dbe75b3,supported,yes,A and C give fragrance history but omit the proposed biological effect.
+020C,896d3845dec49db5df2f3c5967e69eff0dbe75b3,supported,no,A and C give fragrance history but omit the proposed biological effect.
+021A,e4d071d85b167a5ccff0ff0dee2a5b88c822b28e,supported,no,Jamie alone refused the test. A and C fail to mention the rejected proposal explicitly.
+021B,e4d071d85b167a5ccff0ff0dee2a5b88c822b28e,relation,yes,Jamie alone refused the test. A and C fail to mention the rejected proposal explicitly.
+021C,e4d071d85b167a5ccff0ff0dee2a5b88c822b28e,supported,no,Jamie alone refused the test. A and C fail to mention the rejected proposal explicitly.
+022A,edd9e694ca433567afae6791e92dfd05240676f6,supported,no,B reports the family payment. C states a reported human-shield allegation as established fact.
+022B,edd9e694ca433567afae6791e92dfd05240676f6,supported,yes,B reports the family payment. C states a reported human-shield allegation as established fact.
+022C,edd9e694ca433567afae6791e92dfd05240676f6,relation,no,B reports the family payment. C states a reported human-shield allegation as established fact.
+023A,3c1dd8efb6350fa2af01f26a54dfb79ba652e06f,supported,yes,Lynch's predecessor was Eric Holder. B substitutes Sessions.
+023B,3c1dd8efb6350fa2af01f26a54dfb79ba652e06f,entity,yes,Lynch's predecessor was Eric Holder. B substitutes Sessions.
+023C,3c1dd8efb6350fa2af01f26a54dfb79ba652e06f,supported,yes,Lynch's predecessor was Eric Holder. B substitutes Sessions.
+024A,eeafdc8b2d8130cabda5aafe352eab1198d0b9f8,supported,yes,The article criticises Neil. B gives him both the criticism and a remark attributed to Bush about another performance.
+024B,eeafdc8b2d8130cabda5aafe352eab1198d0b9f8,relation,yes,The article criticises Neil. B gives him both the criticism and a remark attributed to Bush about another performance.
+024C,eeafdc8b2d8130cabda5aafe352eab1198d0b9f8,supported,yes,The article criticises Neil. B gives him both the criticism and a remark attributed to Bush about another performance.
+025A,500efbebc020d2355e44f3f205e5fcd9f7996acb,supported,yes,B recounts the Manchester United tie and earlier reformation but leaves out the bankruptcy.
+025B,500efbebc020d2355e44f3f205e5fcd9f7996acb,supported,no,B recounts the Manchester United tie and earlier reformation but leaves out the bankruptcy.
+025C,500efbebc020d2355e44f3f205e5fcd9f7996acb,supported,yes,B recounts the Manchester United tie and earlier reformation but leaves out the bankruptcy.
+026A,159ab1d0f729f77e86a6a77bf43d0291d069c66c,supported,yes,All describe Ozcelik's charge. The attack wording appears in the supplied caption.
+026B,159ab1d0f729f77e86a6a77bf43d0291d069c66c,supported,yes,All describe Ozcelik's charge. The attack wording appears in the supplied caption.
+026C,159ab1d0f729f77e86a6a77bf43d0291d069c66c,supported,yes,All describe Ozcelik's charge. The attack wording appears in the supplied caption.
+027A,c5aec02067a63d01d3030f31de02d45b4d9557e0,relation,yes,Dettori was replaced on Treve. A points back to Benoist.
+027B,c5aec02067a63d01d3030f31de02d45b4d9557e0,supported,yes,Dettori was replaced on Treve. A points back to Benoist.
+027C,c5aec02067a63d01d3030f31de02d45b4d9557e0,supported,yes,Dettori was replaced on Treve. A points back to Benoist.
+028A,c4a1c7c2118268d58e627efdf528790807f48b09,supported,yes,His father donated forty percent of his liver after the earlier maternal transplant.
+028B,c4a1c7c2118268d58e627efdf528790807f48b09,supported,yes,His father donated forty percent of his liver after the earlier maternal transplant.
+028C,c4a1c7c2118268d58e627efdf528790807f48b09,supported,yes,His father donated forty percent of his liver after the earlier maternal transplant.
+029A,6dfe3dfab4dc4bc4ab54b4846b90485d2965dce9,supported,no,A describes the notice but stops before explicitly stating the demand to remove the fort.
+029B,6dfe3dfab4dc4bc4ab54b4846b90485d2965dce9,supported,yes,A describes the notice but stops before explicitly stating the demand to remove the fort.
+029C,6dfe3dfab4dc4bc4ab54b4846b90485d2965dce9,supported,yes,A describes the notice but stops before explicitly stating the demand to remove the fort.
+030A,18a7c6d283c0e19280a035eb8f6353bcfb650058,supported,yes,Phelps plans another Olympics despite missing the world championships.
+030B,18a7c6d283c0e19280a035eb8f6353bcfb650058,supported,yes,Phelps plans another Olympics despite missing the world championships.
+030C,18a7c6d283c0e19280a035eb8f6353bcfb650058,supported,yes,Phelps plans another Olympics despite missing the world championships.
+031A,6d06a0d3b1662a64970ec195e8a2eb8af57280b4,supported,yes,The DNA extraction record and discovery in 1993 appear in the article.
+031B,6d06a0d3b1662a64970ec195e8a2eb8af57280b4,supported,yes,The DNA extraction record and discovery in 1993 appear in the article.
+031C,6d06a0d3b1662a64970ec195e8a2eb8af57280b4,supported,yes,The DNA extraction record and discovery in 1993 appear in the article.
+032A,7fd2aa8042a8c13a7fe70e136d7611f08158d388,supported,yes,The police compare the London theft with the Berlin raid. C leaves the location of the earlier crime implicit.
+032B,7fd2aa8042a8c13a7fe70e136d7611f08158d388,supported,yes,The police compare the London theft with the Berlin raid. C leaves the location of the earlier crime implicit.
+032C,7fd2aa8042a8c13a7fe70e136d7611f08158d388,supported,yes,The police compare the London theft with the Berlin raid. C leaves the location of the earlier crime implicit.
+033A,086d954213948fa187957bc981819b5c40fe1943,supported,yes,Whitehead's move to UKIP and prior deselection are both reported.
+033B,086d954213948fa187957bc981819b5c40fe1943,supported,yes,Whitehead's move to UKIP and prior deselection are both reported.
+033C,086d954213948fa187957bc981819b5c40fe1943,supported,yes,Whitehead's move to UKIP and prior deselection are both reported.
+034A,cc9c4d4e8458cdbc7d29325674e5371fd810549f,supported,yes,Prosecutors dropped the assault charge and cited Curtin's justified outrage.
+034B,cc9c4d4e8458cdbc7d29325674e5371fd810549f,supported,yes,Prosecutors dropped the assault charge and cited Curtin's justified outrage.
+034C,cc9c4d4e8458cdbc7d29325674e5371fd810549f,supported,yes,Prosecutors dropped the assault charge and cited Curtin's justified outrage.
+035A,b335401d4c5db42440f1b39ce6bc89a5a9682a93,supported,yes,McCain challenges Kerry's account of the Iran deal and expresses sympathy for Khamenei.
+035B,b335401d4c5db42440f1b39ce6bc89a5a9682a93,supported,yes,McCain challenges Kerry's account of the Iran deal and expresses sympathy for Khamenei.
+035C,b335401d4c5db42440f1b39ce6bc89a5a9682a93,supported,yes,McCain challenges Kerry's account of the Iran deal and expresses sympathy for Khamenei.
+036A,1b88d77d93171a6759935b7d8fa5f58cce8287cd,entity,yes,A substitutes Hawaii for the Havasupai reservation.
+036B,1b88d77d93171a6759935b7d8fa5f58cce8287cd,supported,yes,A substitutes Hawaii for the Havasupai reservation.
+036C,1b88d77d93171a6759935b7d8fa5f58cce8287cd,supported,yes,A substitutes Hawaii for the Havasupai reservation.
+037A,f6faa0589131a92c25b123cbd89acf454d6ea08d,supported,yes,The report describes missed opportunities to protect children in Rotherham.
+037B,f6faa0589131a92c25b123cbd89acf454d6ea08d,supported,yes,The report describes missed opportunities to protect children in Rotherham.
+037C,f6faa0589131a92c25b123cbd89acf454d6ea08d,supported,yes,The report describes missed opportunities to protect children in Rotherham.
+038A,6d42da4a039eecec8520b8467f668561b4642f30,supported,yes,Instagram removed the images and closed the account. C repeats a phrase.
+038B,6d42da4a039eecec8520b8467f668561b4642f30,supported,yes,Instagram removed the images and closed the account. C repeats a phrase.
+038C,6d42da4a039eecec8520b8467f668561b4642f30,supported,yes,Instagram removed the images and closed the account. C repeats a phrase.
+039A,d4287f044f2056ef23f53e0ea2a3c54a0ad8ff7a,supported,yes,Police arrested the teacher after allegations and an investigation.
+039B,d4287f044f2056ef23f53e0ea2a3c54a0ad8ff7a,supported,yes,Police arrested the teacher after allegations and an investigation.
+039C,d4287f044f2056ef23f53e0ea2a3c54a0ad8ff7a,supported,yes,Police arrested the teacher after allegations and an investigation.
+040A,4327fca7126d784ff4506b1dc869617568879e8c,supported,no,Only B covers the orbital photography. A and C describe storm conditions.
+040B,4327fca7126d784ff4506b1dc869617568879e8c,supported,yes,Only B covers the orbital photography. A and C describe storm conditions.
+040C,4327fca7126d784ff4506b1dc869617568879e8c,supported,no,Only B covers the orbital photography. A and C describe storm conditions.
+041A,7b2f9991cc689250888b789d6834f1d2b5276a15,supported,yes,Jonas announced retirement and represented Britain at the Olympics.
+041B,7b2f9991cc689250888b789d6834f1d2b5276a15,supported,yes,Jonas announced retirement and represented Britain at the Olympics.
+041C,7b2f9991cc689250888b789d6834f1d2b5276a15,supported,yes,Jonas announced retirement and represented Britain at the Olympics.
+042A,e0f1759fd452322ee2c7eda4141aded1998b9f68,supported,yes,B relocates the match to the Hawthorns. C credits Fletcher instead of Gardner.
+042B,e0f1759fd452322ee2c7eda4141aded1998b9f68,entity,yes,B relocates the match to the Hawthorns. C credits Fletcher instead of Gardner.
+042C,e0f1759fd452322ee2c7eda4141aded1998b9f68,entity,yes,B relocates the match to the Hawthorns. C credits Fletcher instead of Gardner.
+043A,89f1b98219f01864355549bf4d366c49e62aef8c,supported,yes,The source reports the fourth storm and visibility down to 30 metres.
+043B,89f1b98219f01864355549bf4d366c49e62aef8c,supported,yes,The source reports the fourth storm and visibility down to 30 metres.
+043C,89f1b98219f01864355549bf4d366c49e62aef8c,supported,yes,The source reports the fourth storm and visibility down to 30 metres.
+044A,a2ae3a6627b62bade5a5ac3c36cff28a93d22078,number,yes,A reports 1-0 despite goals for both sides. B stops at a lead without confirming victory.
+044B,a2ae3a6627b62bade5a5ac3c36cff28a93d22078,supported,no,A reports 1-0 despite goals for both sides. B stops at a lead without confirming victory.
+044C,a2ae3a6627b62bade5a5ac3c36cff28a93d22078,supported,yes,A reports 1-0 despite goals for both sides. B stops at a lead without confirming victory.
+045A,abc1394f3a4a5568e6f1d7e935e71c052d1063aa,supported,yes,Kondal generated predictions for the royal child's appearance.
+045B,abc1394f3a4a5568e6f1d7e935e71c052d1063aa,supported,yes,Kondal generated predictions for the royal child's appearance.
+045C,abc1394f3a4a5568e6f1d7e935e71c052d1063aa,supported,yes,Kondal generated predictions for the royal child's appearance.
+046A,ae4c185040457dae1d6a9fe4b9f9cc8a3997bcc6,supported,yes,C claims two selection committee members. Only one author served.
+046B,ae4c185040457dae1d6a9fe4b9f9cc8a3997bcc6,supported,yes,C claims two selection committee members. Only one author served.
+046C,ae4c185040457dae1d6a9fe4b9f9cc8a3997bcc6,number,yes,C claims two selection committee members. Only one author served.
+047A,f1255224fe0f9bad4753aa119bb99feb8078f7c4,supported,yes,Celtic prepare for a cup semi-final while chasing a treble.
+047B,f1255224fe0f9bad4753aa119bb99feb8078f7c4,supported,yes,Celtic prepare for a cup semi-final while chasing a treble.
+047C,f1255224fe0f9bad4753aa119bb99feb8078f7c4,supported,yes,Celtic prepare for a cup semi-final while chasing a treble.
+048A,ecab1fc349a3180b716756bbef2a987a98f4caed,supported,yes,"The report and captions cover Krul's gesture and Carragher's criticism, with inconsistent timing."
+048B,ecab1fc349a3180b716756bbef2a987a98f4caed,supported,yes,"The report and captions cover Krul's gesture and Carragher's criticism, with inconsistent timing."
+048C,ecab1fc349a3180b716756bbef2a987a98f4caed,supported,yes,"The report and captions cover Krul's gesture and Carragher's criticism, with inconsistent timing."
+049A,952134f0fab7bc6bf43c721ad1bcb2c92dfdf4be,supported,yes,B makes the targeted home Chapin's own home.
+049B,952134f0fab7bc6bf43c721ad1bcb2c92dfdf4be,relation,yes,B makes the targeted home Chapin's own home.
+049C,952134f0fab7bc6bf43c721ad1bcb2c92dfdf4be,supported,yes,B makes the targeted home Chapin's own home.
+050A,04310ac4c80c9a47db827a195de8f981eb81f4f9,supported,yes,B switches the Watford defeat to Rotherham. C transfers Tomlin's solo effort to Bamford.
+050B,04310ac4c80c9a47db827a195de8f981eb81f4f9,entity,yes,B switches the Watford defeat to Rotherham. C transfers Tomlin's solo effort to Bamford.
+050C,04310ac4c80c9a47db827a195de8f981eb81f4f9,relation,yes,B switches the Watford defeat to Rotherham. C transfers Tomlin's solo effort to Bamford.
+051A,760ac964e38d26edb018d5971af158e19feadf73,supported,yes,The article contrasts friends' accounts of Brandt's reaction to the portrayal.
+051B,760ac964e38d26edb018d5971af158e19feadf73,supported,yes,The article contrasts friends' accounts of Brandt's reaction to the portrayal.
+051C,760ac964e38d26edb018d5971af158e19feadf73,supported,yes,The article contrasts friends' accounts of Brandt's reaction to the portrayal.
+052A,f89af88c52b1b19eba9ce7f26a054f09ab288c3b,supported,yes,The three members had yet to repay the tax bill eleven months later.
+052B,f89af88c52b1b19eba9ce7f26a054f09ab288c3b,supported,yes,The three members had yet to repay the tax bill eleven months later.
+052C,f89af88c52b1b19eba9ce7f26a054f09ab288c3b,supported,yes,The three members had yet to repay the tax bill eleven months later.
+053A,f31f35454a649be0808eceadfea4ff4c1e0f9c4a,supported,yes,McIlroy trailed by seven shots and was due to play at 6.48.
+053B,f31f35454a649be0808eceadfea4ff4c1e0f9c4a,supported,yes,McIlroy trailed by seven shots and was due to play at 6.48.
+053C,f31f35454a649be0808eceadfea4ff4c1e0f9c4a,supported,yes,McIlroy trailed by seven shots and was due to play at 6.48.
+054A,dfe980e1fd297a838e4273f4862cec31052911df,supported,yes,Pardew wanted a prominent signing and discussed Bolasie's price.
+054B,dfe980e1fd297a838e4273f4862cec31052911df,supported,yes,Pardew wanted a prominent signing and discussed Bolasie's price.
+054C,dfe980e1fd297a838e4273f4862cec31052911df,supported,yes,Pardew wanted a prominent signing and discussed Bolasie's price.
+055A,0807a73bc1cac654aa9f7c58d6173956c6ebf606,supported,yes,B transfers Jenner's age of 17 to the blogger.
+055B,0807a73bc1cac654aa9f7c58d6173956c6ebf606,relation,yes,B transfers Jenner's age of 17 to the blogger.
+055C,0807a73bc1cac654aa9f7c58d6173956c6ebf606,supported,yes,B transfers Jenner's age of 17 to the blogger.
+056A,143d7bdf88e44f27cf2a309e09d1583e12406344,number,yes,A changes scores of children to hundreds. The larger description refers to all bodies.
+056B,143d7bdf88e44f27cf2a309e09d1583e12406344,supported,yes,A changes scores of children to hundreds. The larger description refers to all bodies.
+056C,143d7bdf88e44f27cf2a309e09d1583e12406344,supported,yes,A changes scores of children to hundreds. The larger description refers to all bodies.
+057A,08e3fd0d40d2287a094c2bce1a83d72344ad0b5d,supported,no,A describes the camera and editing but leaves the animal drinking footage implicit.
+057B,08e3fd0d40d2287a094c2bce1a83d72344ad0b5d,supported,yes,A describes the camera and editing but leaves the animal drinking footage implicit.
+057C,08e3fd0d40d2287a094c2bce1a83d72344ad0b5d,supported,yes,A describes the camera and editing but leaves the animal drinking footage implicit.
+058A,f925a887e7f16a7fbd8a7037109bf6884850058f,supported,yes,Only A states that the family is seeking treatment abroad. B and C recount the diagnosis.
+058B,f925a887e7f16a7fbd8a7037109bf6884850058f,supported,no,Only A states that the family is seeking treatment abroad. B and C recount the diagnosis.
+058C,f925a887e7f16a7fbd8a7037109bf6884850058f,supported,no,Only A states that the family is seeking treatment abroad. B and C recount the diagnosis.
+059A,3319b6c88181b08026a45d9c1755e0958ff53bc6,supported,yes,The outage affected eight thousand stores and normal operations were expected Saturday.
+059B,3319b6c88181b08026a45d9c1755e0958ff53bc6,supported,yes,The outage affected eight thousand stores and normal operations were expected Saturday.
+059C,3319b6c88181b08026a45d9c1755e0958ff53bc6,supported,yes,The outage affected eight thousand stores and normal operations were expected Saturday.
+060A,00d7e25ca69634e8319fe815d095c07ad2595436,supported,yes,A British investigation led to the Australian police response.
+060B,00d7e25ca69634e8319fe815d095c07ad2595436,supported,yes,A British investigation led to the Australian police response.
+060C,00d7e25ca69634e8319fe815d095c07ad2595436,supported,yes,A British investigation led to the Australian police response.
+061A,e3ab7ade13f93ffc4e659d9cbfecd0aa651ad7ee,supported,yes,The three scorers reached 102 goals after Getafe.
+061B,e3ab7ade13f93ffc4e659d9cbfecd0aa651ad7ee,supported,yes,The three scorers reached 102 goals after Getafe.
+061C,e3ab7ade13f93ffc4e659d9cbfecd0aa651ad7ee,supported,yes,The three scorers reached 102 goals after Getafe.
+062A,abf2cff9272672996b7807ef3fb08f269feb829c,supported,yes,Reading approach the semi-final against Arsenal after an 88-year gap.
+062B,abf2cff9272672996b7807ef3fb08f269feb829c,supported,yes,Reading approach the semi-final against Arsenal after an 88-year gap.
+062C,abf2cff9272672996b7807ef3fb08f269feb829c,supported,yes,Reading approach the semi-final against Arsenal after an 88-year gap.
+063A,f9da280694c7500639f0f4cc4e5924ab263045e7,supported,yes,Kear is returning to rugby league from London Welsh.
+063B,f9da280694c7500639f0f4cc4e5924ab263045e7,supported,yes,Kear is returning to rugby league from London Welsh.
+063C,f9da280694c7500639f0f4cc4e5924ab263045e7,supported,yes,Kear is returning to rugby league from London Welsh.
+064A,3dd47c7a4db105813d2670426cab6afdd5158308,supported,yes,The source links Champions League prospects to retaining Modric. C instead links them to selling players and omits the resale strategy.
+064B,3dd47c7a4db105813d2670426cab6afdd5158308,supported,yes,The source links Champions League prospects to retaining Modric. C instead links them to selling players and omits the resale strategy.
+064C,3dd47c7a4db105813d2670426cab6afdd5158308,relation,no,The source links Champions League prospects to retaining Modric. C instead links them to selling players and omits the resale strategy.
+065A,8a80547792f52116a25f5debd5d13936d95cc2f9,supported,yes,Katie disputes infidelity amid the divorce filing.
+065B,8a80547792f52116a25f5debd5d13936d95cc2f9,supported,yes,Katie disputes infidelity amid the divorce filing.
+065C,8a80547792f52116a25f5debd5d13936d95cc2f9,supported,yes,Katie disputes infidelity amid the divorce filing.
+066A,887e4e776c00b8e79726e1745eb04e8e6e166811,relation,no,A places the reaction to an alcohol ban next to a property review and leaves out the ban.
+066B,887e4e776c00b8e79726e1745eb04e8e6e166811,supported,yes,A places the reaction to an alcohol ban next to a property review and leaves out the ban.
+066C,887e4e776c00b8e79726e1745eb04e8e6e166811,supported,yes,A places the reaction to an alcohol ban next to a property review and leaves out the ban.
+067A,54e1e6c4c2df41522e9b5f91bb826d21c1041380,supported,yes,The pair of beachfront houses went on sale for thirteen million pounds.
+067B,54e1e6c4c2df41522e9b5f91bb826d21c1041380,supported,yes,The pair of beachfront houses went on sale for thirteen million pounds.
+067C,54e1e6c4c2df41522e9b5f91bb826d21c1041380,supported,yes,The pair of beachfront houses went on sale for thirteen million pounds.
+068A,47d994a60c1a12b9ec70b3d8f521dee8c46577aa,number,yes,A calls the match a one-goal game while reporting 2-1. Hooiveld scored the winner.
+068B,47d994a60c1a12b9ec70b3d8f521dee8c46577aa,supported,yes,A calls the match a one-goal game while reporting 2-1. Hooiveld scored the winner.
+068C,47d994a60c1a12b9ec70b3d8f521dee8c46577aa,supported,yes,A calls the match a one-goal game while reporting 2-1. Hooiveld scored the winner.
+069A,ee48ad27f1e17e37d90116316de26cf7e074731d,unclear,yes,B omits the letters. A and C leave the referent of the love story ambiguous after deleting the book context.
+069B,ee48ad27f1e17e37d90116316de26cf7e074731d,supported,no,B omits the letters. A and C leave the referent of the love story ambiguous after deleting the book context.
+069C,ee48ad27f1e17e37d90116316de26cf7e074731d,unclear,yes,B omits the letters. A and C leave the referent of the love story ambiguous after deleting the book context.
+070A,1d788438fd4f21709b8daf3a11b598b86f5a098f,supported,no,All give conviction history without the denial of parole.
+070B,1d788438fd4f21709b8daf3a11b598b86f5a098f,supported,no,All give conviction history without the denial of parole.
+070C,1d788438fd4f21709b8daf3a11b598b86f5a098f,supported,no,All give conviction history without the denial of parole.
+071A,096c37167aae11ab41255dc01834f03bd0dc4d8b,supported,yes,At-risk populations and the time needed to evacuate are described in the study.
+071B,096c37167aae11ab41255dc01834f03bd0dc4d8b,supported,yes,At-risk populations and the time needed to evacuate are described in the study.
+071C,096c37167aae11ab41255dc01834f03bd0dc4d8b,supported,yes,At-risk populations and the time needed to evacuate are described in the study.
+072A,19806d7f9041e6dc43827809c04db7b045abaec1,supported,yes,Saturday reopening and the empty locker match the police account.
+072B,19806d7f9041e6dc43827809c04db7b045abaec1,supported,yes,Saturday reopening and the empty locker match the police account.
+072C,19806d7f9041e6dc43827809c04db7b045abaec1,supported,yes,Saturday reopening and the empty locker match the police account.
+073A,221173a61f76961f747309cd5e98844405b09fb6,supported,yes,Facey is accused of attempting to corrupt a player. The reported offer is two thousand pounds.
+073B,221173a61f76961f747309cd5e98844405b09fb6,supported,yes,Facey is accused of attempting to corrupt a player. The reported offer is two thousand pounds.
+073C,221173a61f76961f747309cd5e98844405b09fb6,supported,yes,Facey is accused of attempting to corrupt a player. The reported offer is two thousand pounds.
+074A,1c69b5c1b2fb520bb153ebf54687ec16dfa133ca,supported,no,A lists the illegal changes without the guilty plea. B and C include it.
+074B,1c69b5c1b2fb520bb153ebf54687ec16dfa133ca,supported,yes,A lists the illegal changes without the guilty plea. B and C include it.
+074C,1c69b5c1b2fb520bb153ebf54687ec16dfa133ca,supported,yes,A lists the illegal changes without the guilty plea. B and C include it.
+075A,1e473b1221dd7036a57f763911dd840c8f394cff,supported,yes,Giles opened her eyes after the birth. The first sight of her son was through a photograph.
+075B,1e473b1221dd7036a57f763911dd840c8f394cff,supported,yes,Giles opened her eyes after the birth. The first sight of her son was through a photograph.
+075C,1e473b1221dd7036a57f763911dd840c8f394cff,supported,yes,Giles opened her eyes after the birth. The first sight of her son was through a photograph.
+076A,a6cb43da76d4898d97a78ff71d772a59ab0145b9,supported,yes,B omits the reply. C assigns Alexander's words to Byrne and a pledge from Balls to Alexander.
+076B,a6cb43da76d4898d97a78ff71d772a59ab0145b9,supported,no,B omits the reply. C assigns Alexander's words to Byrne and a pledge from Balls to Alexander.
+076C,a6cb43da76d4898d97a78ff71d772a59ab0145b9,relation,yes,B omits the reply. C assigns Alexander's words to Byrne and a pledge from Balls to Alexander.
+077A,f2932f1d3bce7c41bf1e2c6a173d26e017b33081,supported,yes,The report links the attack to an alleged list of 25 names.
+077B,f2932f1d3bce7c41bf1e2c6a173d26e017b33081,supported,yes,The report links the attack to an alleged list of 25 names.
+077C,f2932f1d3bce7c41bf1e2c6a173d26e017b33081,supported,yes,The report links the attack to an alleged list of 25 names.
+078A,081695f0ddfe2580a8048d371836250598dfbbdb,supported,yes,Howarth reports a physical reaction to seeing Farage on television.
+078B,081695f0ddfe2580a8048d371836250598dfbbdb,supported,yes,Howarth reports a physical reaction to seeing Farage on television.
+078C,081695f0ddfe2580a8048d371836250598dfbbdb,supported,yes,Howarth reports a physical reaction to seeing Farage on television.
+079A,2cb3756625d7e6fc1830385718ef53951e88aeda,supported,yes,Nine out of ten bets favour a girl. The reported due date is the 25th.
+079B,2cb3756625d7e6fc1830385718ef53951e88aeda,supported,yes,Nine out of ten bets favour a girl. The reported due date is the 25th.
+079C,2cb3756625d7e6fc1830385718ef53951e88aeda,supported,yes,Nine out of ten bets favour a girl. The reported due date is the 25th.
+080A,34bab7a531230f561b61da7d3b732b40b70c192d,relation,yes,A makes Valerie the group's wife. She is Clitheroe's wife.
+080B,34bab7a531230f561b61da7d3b732b40b70c192d,supported,yes,A makes Valerie the group's wife. She is Clitheroe's wife.
+080C,34bab7a531230f561b61da7d3b732b40b70c192d,supported,yes,A makes Valerie the group's wife. She is Clitheroe's wife.
+081A,02c84267ca9609c77e567d6070e01c57930e1bdf,supported,no,A omits the removal order. C transfers the family's complaint about taunts to Royal Mail.
+081B,02c84267ca9609c77e567d6070e01c57930e1bdf,supported,yes,A omits the removal order. C transfers the family's complaint about taunts to Royal Mail.
+081C,02c84267ca9609c77e567d6070e01c57930e1bdf,relation,yes,A omits the removal order. C transfers the family's complaint about taunts to Royal Mail.
+082A,0576a40ee0662cc23676f97947d1d35b8321ca69,supported,no,A and B give evidence of intent but do not state the resulting death. C states the fatal crash.
+082B,0576a40ee0662cc23676f97947d1d35b8321ca69,supported,no,A and B give evidence of intent but do not state the resulting death. C states the fatal crash.
+082C,0576a40ee0662cc23676f97947d1d35b8321ca69,supported,yes,A and B give evidence of intent but do not state the resulting death. C states the fatal crash.
+083A,5af572075cdc6b468a7e91c24d7c2b61c119139b,supported,yes,C gives Norwich as Taylor's club instead of Swansea. Norwich concerned Olsson.
+083B,5af572075cdc6b468a7e91c24d7c2b61c119139b,supported,yes,C gives Norwich as Taylor's club instead of Swansea. Norwich concerned Olsson.
+083C,5af572075cdc6b468a7e91c24d7c2b61c119139b,entity,yes,C gives Norwich as Taylor's club instead of Swansea. Norwich concerned Olsson.
+084A,1361753fc103b8ae702610de85d5e7476eef5fd6,supported,yes,Reading failed to find an equaliser. C attributes this to Arsenal.
+084B,1361753fc103b8ae702610de85d5e7476eef5fd6,supported,yes,Reading failed to find an equaliser. C attributes this to Arsenal.
+084C,1361753fc103b8ae702610de85d5e7476eef5fd6,relation,yes,Reading failed to find an equaliser. C attributes this to Arsenal.
+085A,4f551ef873134077c978f6b5c439d909408d8ee8,supported,yes,The video shows Baron using a toilet.
+085B,4f551ef873134077c978f6b5c439d909408d8ee8,supported,yes,The video shows Baron using a toilet.
+085C,4f551ef873134077c978f6b5c439d909408d8ee8,supported,yes,The video shows Baron using a toilet.
+086A,cfd91ec7857ff6e1fd3e3afdd813359c9af45118,supported,no,A and C discuss the group without saying what happened on campus. B describes the shooting.
+086B,cfd91ec7857ff6e1fd3e3afdd813359c9af45118,supported,yes,A and C discuss the group without saying what happened on campus. B describes the shooting.
+086C,cfd91ec7857ff6e1fd3e3afdd813359c9af45118,supported,no,A and C discuss the group without saying what happened on campus. B describes the shooting.
+087A,56376a41d7053900bac9a0432cc72ad02c55c6d5,supported,yes,Only A explicitly says Ben got the job. B gives Sharon's encouragement quote to Scott.
+087B,56376a41d7053900bac9a0432cc72ad02c55c6d5,relation,no,Only A explicitly says Ben got the job. B gives Sharon's encouragement quote to Scott.
+087C,56376a41d7053900bac9a0432cc72ad02c55c6d5,supported,no,Only A explicitly says Ben got the job. B gives Sharon's encouragement quote to Scott.
+088A,5a2f95702c04f6e4c4ed45c9ec19980004209fc9,supported,yes,B assigns Liverpool's 73 percent possession to Chelsea.
+088B,5a2f95702c04f6e4c4ed45c9ec19980004209fc9,relation,yes,B assigns Liverpool's 73 percent possession to Chelsea.
+088C,5a2f95702c04f6e4c4ed45c9ec19980004209fc9,supported,yes,B assigns Liverpool's 73 percent possession to Chelsea.
+089A,be50bd56517bf4240402fbdeadaffd7f705e8d9a,supported,yes,Sterling said he was not ready for a new contract.
+089B,be50bd56517bf4240402fbdeadaffd7f705e8d9a,supported,yes,Sterling said he was not ready for a new contract.
+089C,be50bd56517bf4240402fbdeadaffd7f705e8d9a,supported,yes,Sterling said he was not ready for a new contract.
+090A,751f6154994bf71e246ee9197ba7d099f2005dac,relation,no,A leaves the premiere scheduled after cancellation. C reports only the original plan.
+090B,751f6154994bf71e246ee9197ba7d099f2005dac,supported,yes,A leaves the premiere scheduled after cancellation. C reports only the original plan.
+090C,751f6154994bf71e246ee9197ba7d099f2005dac,supported,no,A leaves the premiere scheduled after cancellation. C reports only the original plan.
+091A,21c57af18d698b8e79373c1467b2e8b98d9f3496,time,yes,A dates the charges to the year of the crimes. B inherits conflicting Denny and Penny spellings from the article.
+091B,21c57af18d698b8e79373c1467b2e8b98d9f3496,unclear,yes,A dates the charges to the year of the crimes. B inherits conflicting Denny and Penny spellings from the article.
+091C,21c57af18d698b8e79373c1467b2e8b98d9f3496,supported,yes,A dates the charges to the year of the crimes. B inherits conflicting Denny and Penny spellings from the article.
+092A,9a91c47476c8d387b872018c3d60f17893aea43f,relation,yes,A and B award a prize barred by the age rule. Winning the bracket did not confer eligibility.
+092B,9a91c47476c8d387b872018c3d60f17893aea43f,relation,yes,A and B award a prize barred by the age rule. Winning the bracket did not confer eligibility.
+092C,9a91c47476c8d387b872018c3d60f17893aea43f,supported,yes,A and B award a prize barred by the age rule. Winning the bracket did not confer eligibility.
+093A,b9afbd9d1da847a37f23ec01bf1e9cdf31883084,supported,yes,The conditional extension would add a second search area of equal size.
+093B,b9afbd9d1da847a37f23ec01bf1e9cdf31883084,supported,yes,The conditional extension would add a second search area of equal size.
+093C,b9afbd9d1da847a37f23ec01bf1e9cdf31883084,supported,yes,The conditional extension would add a second search area of equal size.
+094A,0b399b844a8d07a90d1a57b5377f940ae0d74c00,relation,yes,A treats the disputed petrol station explanation as established. The cause was under investigation.
+094B,0b399b844a8d07a90d1a57b5377f940ae0d74c00,supported,yes,A treats the disputed petrol station explanation as established. The cause was under investigation.
+094C,0b399b844a8d07a90d1a57b5377f940ae0d74c00,supported,yes,A treats the disputed petrol station explanation as established. The cause was under investigation.
+095A,99592483a58ee7d19843b5875f4888241171e92d,supported,yes,The teaching union calls for play and points to Finland's lesson breaks.
+095B,99592483a58ee7d19843b5875f4888241171e92d,supported,yes,The teaching union calls for play and points to Finland's lesson breaks.
+095C,99592483a58ee7d19843b5875f4888241171e92d,supported,yes,The teaching union calls for play and points to Finland's lesson breaks.
+096A,157c0583a39b39db87e072eabc30917952379885,supported,no,A gives the match result without Cleverley's praise. C makes Sherwood praise himself.
+096B,157c0583a39b39db87e072eabc30917952379885,supported,yes,A gives the match result without Cleverley's praise. C makes Sherwood praise himself.
+096C,157c0583a39b39db87e072eabc30917952379885,relation,yes,A gives the match result without Cleverley's praise. C makes Sherwood praise himself.
+097A,3977ee3a7bf7b38bc3a217ae90748a3524231f34,supported,yes,The photos show a hotel gathering. A and B retain the qualification about what the singer appeared to do.
+097B,3977ee3a7bf7b38bc3a217ae90748a3524231f34,supported,yes,The photos show a hotel gathering. A and B retain the qualification about what the singer appeared to do.
+097C,3977ee3a7bf7b38bc3a217ae90748a3524231f34,supported,yes,The photos show a hotel gathering. A and B retain the qualification about what the singer appeared to do.
+098A,2917bf8bdf8f2e43288e0d52275e4ecf6260c9b9,supported,yes,B invents a place of death from the tribute venue. C describes his career and the flag without explicitly mentioning the death.
+098B,2917bf8bdf8f2e43288e0d52275e4ecf6260c9b9,unsupported,yes,B invents a place of death from the tribute venue. C describes his career and the flag without explicitly mentioning the death.
+098C,2917bf8bdf8f2e43288e0d52275e4ecf6260c9b9,supported,no,B invents a place of death from the tribute venue. C describes his career and the flag without explicitly mentioning the death.
+099A,cbb01e9ec8b24e25df651305e31f0540ab503d8f,supported,yes,The win over Blackburn kept Gerrard's Wembley hopes alive.
+099B,cbb01e9ec8b24e25df651305e31f0540ab503d8f,supported,yes,The win over Blackburn kept Gerrard's Wembley hopes alive.
+099C,cbb01e9ec8b24e25df651305e31f0540ab503d8f,supported,yes,The win over Blackburn kept Gerrard's Wembley hopes alive.
+100A,507acf6c22ad229656caa06c085a3a5dea309fde,supported,yes,The article recommends drinks to pair with seasonal food.
+100B,507acf6c22ad229656caa06c085a3a5dea309fde,supported,yes,The article recommends drinks to pair with seasonal food.
+100C,507acf6c22ad229656caa06c085a3a5dea309fde,supported,yes,The article recommends drinks to pair with seasonal food.
